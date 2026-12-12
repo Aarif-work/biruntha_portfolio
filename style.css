@@ -1556,66 +1556,115 @@ body {
     gap: 1.5rem;
 }
 
+/*
+ * Footer navigation cards adapted from:
+ * From Uiverse.io by Cobp - https://uiverse.io/Cobp/popular-gecko-2
+ * MIT License, Copyright (c) Cobp (Fabio Cobb)
+ */
 .nav-card {
     position: relative;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    backdrop-filter: blur(10px);
-    border-radius: 20px;
-    padding: 2.2rem 1.8rem;
+    background: linear-gradient(
+        to top right,
+        #975af4,
+        #2f7cf8 40%,
+        #78aafa 65%,
+        #934cff 100%
+    );
+    padding: 4px;
+    border-radius: 32px;
     text-decoration: none;
-    transition: all 0.3s var(--ease);
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
-    overflow: hidden;
-}
-
-.nav-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(135deg, var(--cyan-glow), transparent 60%);
-    opacity: 0;
-    transition: opacity 0.3s;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 
 .nav-card:hover {
-    border-color: var(--cyan);
-    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(47, 124, 248, 0.25);
 }
 
-.nav-card:hover::before {
-    opacity: 1;
+.nav-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    color: #fff;
+}
+
+.nav-card-badge {
+    font-size: 13px;
+    font-weight: 600;
+    font-style: italic;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 6px #2975ee;
 }
 
 .nav-card-icon {
-    font-size: 1.8rem;
+    font-size: 1.25rem;
+    line-height: 1;
 }
 
-.nav-card h3 {
+.nav-card-body {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    background-color: #161a20;
+    border-radius: 28px;
+    color: #838383;
+    font-size: 12px;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.nav-card-body h3 {
     font-family: var(--heading);
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--text);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #bab9b9;
+    margin: 0;
 }
 
-.nav-card p {
+.nav-card-body p {
     font-size: 0.85rem;
     line-height: 1.6;
     color: var(--text-soft);
+    margin: 0;
 }
 
-.nav-card-arrow {
+.nav-card-btn {
     margin-top: auto;
-    color: var(--cyan);
-    font-size: 1.1rem;
-    font-weight: 700;
-    transition: transform 0.3s;
+    display: block;
+    background: linear-gradient(
+        4deg,
+        #975af4,
+        #2f7cf8 40%,
+        #78aafa 65%,
+        #934cff 100%
+    );
+    padding: 10px 12px;
+    border: none;
+    width: 100%;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.6);
 }
 
-.nav-card:hover .nav-card-arrow {
-    transform: translateX(5px);
+.nav-card:hover .nav-card-btn {
+    color: #ffffff;
+    text-shadow: 0 0 8px #fff;
+    transform: scale(1.03);
+}
+
+.nav-card:active .nav-card-btn {
+    transform: scale(1);
 }
 
 @media screen and (max-width: 768px) {
