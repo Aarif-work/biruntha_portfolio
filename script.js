@@ -90,6 +90,91 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, 500);
 
+    // ── Project category filter toggle ───────────
+    const filterButtons = document.querySelectorAll('.filter-toggle-btn');
+    const projectItems = document.querySelectorAll('.project-item');
+    const emptyState = document.getElementById('projects-empty-state');
+
+    if (filterButtons.length && projectItems.length) {
+        const applyFilter = (category) => {
+            let visibleCount = 0;
+            projectItems.forEach(item => {
+                const matches = item.dataset.category === category;
+                item.classList.toggle('is-filtered-out', !matches);
+                if (matches) visibleCount++;
+            });
+            if (emptyState) {
+                emptyState.hidden = visibleCount > 0;
+            }
+            window.dispatchEvent(new Event('resize'));
+        };
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    const isActive = b === btn;
+                    b.classList.toggle('active', isActive);
+                    b.setAttribute('aria-selected', String(isActive));
+                });
+                applyFilter(btn.dataset.filter);
+            });
+        });
+
+        const initialActive = document.querySelector('.filter-toggle-btn.active');
+        if (initialActive) {
+            applyFilter(initialActive.dataset.filter);
+        }
+    }
+
+    // ── Project carousel floating arrows ─────────
+    document.querySelectorAll('.project-images-wrap').forEach(wrap => {
+        const carousel = wrap.querySelector('.project-images-carousel');
+        if (!carousel) return;
+
+        const createArrow = (direction, label, pathD) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `carousel-arrow carousel-arrow-${direction}`;
+            btn.setAttribute('aria-label', label);
+            btn.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="${pathD}"></polyline></svg>`;
+            return btn;
+        };
+
+        const prevBtn = createArrow('prev', 'Previous photo', '15 18 9 12 15 6');
+        const nextBtn = createArrow('next', 'Next photo', '9 18 15 12 9 6');
+        wrap.appendChild(prevBtn);
+        wrap.appendChild(nextBtn);
+
+        const getStep = () => {
+            const firstImg = carousel.querySelector('.project-img');
+            if (!firstImg) return 300;
+            const gap = parseFloat(getComputedStyle(carousel).columnGap || getComputedStyle(carousel).gap) || 24;
+            return firstImg.getBoundingClientRect().width + gap;
+        };
+
+        const updateArrows = () => {
+            const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+            prevBtn.classList.toggle('is-hidden', carousel.scrollLeft <= 2);
+            nextBtn.classList.toggle('is-hidden', maxScroll <= 2 || carousel.scrollLeft >= maxScroll - 2);
+        };
+
+        prevBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: -getStep(), behavior: 'smooth' });
+        });
+
+        nextBtn.addEventListener('click', () => {
+            carousel.scrollBy({ left: getStep(), behavior: 'smooth' });
+        });
+
+        carousel.addEventListener('scroll', updateArrows, { passive: true });
+        window.addEventListener('resize', updateArrows);
+        carousel.querySelectorAll('img').forEach(img => {
+            if (!img.complete) img.addEventListener('load', updateArrows);
+        });
+
+        updateArrows();
+    });
+
     // ── Shared: subtle blob parallax on mouse ─────
     if (!isMobile) {
         document.addEventListener('mousemove', (e) => {
