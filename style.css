@@ -1601,7 +1601,9 @@ body {
 }
 
 .nav-card-icon {
-    font-size: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     line-height: 1;
 }
 
