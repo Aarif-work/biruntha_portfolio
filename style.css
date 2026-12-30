@@ -2214,3 +2214,301 @@ body {
         text-align: left;
     }
 }
+
+/* ──────────────────────────────────────────────────
+   HERO "MY STORY" WHITE BUTTON + REALISTIC BUTTERFLIES
+────────────────────────────────────────────────── */
+.hero-story-row {
+    flex-basis: 100%;
+    margin-top: 1.05rem;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.hero-story-wrap {
+    position: relative;
+    display: inline-flex;
+    width: 100%;
+    max-width: 390px;
+    padding: 0;
+}
+
+.btn-story {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.9rem 2rem;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1.5px solid #dbeafe;
+    color: #0b172a;
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.015em;
+    text-decoration: none;
+    box-shadow: 0 8px 26px rgba(14, 165, 233, 0.24), 0 2px 8px rgba(0, 0, 0, 0.22);
+    transition: transform 0.28s var(--ease), background 0.28s var(--ease), box-shadow 0.28s var(--ease);
+}
+
+.btn-story svg {
+    color: #0284c7;
+}
+
+.btn-story:hover {
+    transform: translateY(-2px);
+    background: #f0f9ff;
+    box-shadow: 0 14px 34px rgba(14, 165, 233, 0.36), 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.story-butterfly {
+    position: absolute;
+    z-index: 3;
+    left: 0;
+    top: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    perspective: 140px;
+    will-change: left, top, transform;
+}
+
+.story-butterfly svg {
+    display: block;
+    overflow: visible;
+    filter: drop-shadow(0 3px 6px rgba(14, 165, 233, 0.6)) drop-shadow(0 0 8px rgba(56, 189, 248, 0.45));
+}
+
+.bf-wing {
+    transform-box: view-box;
+}
+
+.bf-wing-left {
+    transform-origin: 31px 30px;
+    animation: bf-flap-left-3d 0.24s ease-in-out infinite alternate;
+}
+
+.bf-wing-right {
+    transform-origin: 33px 30px;
+    animation: bf-flap-right-3d 0.24s ease-in-out infinite alternate;
+}
+
+@keyframes bf-flap-left-3d {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(58deg);
+    }
+}
+
+@keyframes bf-flap-right-3d {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(-58deg);
+    }
+}
+
+/* Large butterfly — smooth clockwise orbit */
+.bf-1 {
+    width: 42px;
+    height: 42px;
+    animation: bf-orbit-cw 6.8s linear infinite;
+}
+
+.bf-1 .bf-wing-left,
+.bf-1 .bf-wing-right {
+    animation-duration: 0.26s;
+}
+
+/* Medium butterfly — wider counter-clockwise orbit */
+.bf-2 {
+    width: 31px;
+    height: 31px;
+    animation: bf-orbit-ccw 8.2s linear -2.8s infinite;
+}
+
+.bf-2 .bf-wing-left,
+.bf-2 .bf-wing-right {
+    animation-duration: 0.2s;
+}
+
+/* Small butterfly — tighter fast clockwise orbit */
+.bf-3 {
+    width: 23px;
+    height: 23px;
+    animation: bf-orbit-tight 5.2s linear -1.5s infinite;
+}
+
+.bf-3 .bf-wing-left,
+.bf-3 .bf-wing-right {
+    animation-duration: 0.16s;
+}
+
+@keyframes bf-orbit-cw {
+    0% {
+        left: -14px;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(20deg);
+    }
+    12% {
+        left: 10%;
+        top: -15px;
+        transform: translate(-50%, -50%) rotate(72deg);
+    }
+    25% {
+        left: 50%;
+        top: -20px;
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+    38% {
+        left: 90%;
+        top: -15px;
+        transform: translate(-50%, -50%) rotate(108deg);
+    }
+    50% {
+        left: calc(100% + 14px);
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(180deg);
+    }
+    62% {
+        left: 90%;
+        top: calc(100% + 15px);
+        transform: translate(-50%, -50%) rotate(252deg);
+    }
+    75% {
+        left: 50%;
+        top: calc(100% + 20px);
+        transform: translate(-50%, -50%) rotate(270deg);
+    }
+    88% {
+        left: 10%;
+        top: calc(100% + 15px);
+        transform: translate(-50%, -50%) rotate(288deg);
+    }
+    100% {
+        left: -14px;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(380deg);
+    }
+}
+
+@keyframes bf-orbit-ccw {
+    0% {
+        left: calc(100% + 20px);
+        top: 48%;
+        transform: translate(-50%, -50%) rotate(-18deg);
+    }
+    12% {
+        left: 88%;
+        top: -22px;
+        transform: translate(-50%, -50%) rotate(-74deg);
+    }
+    25% {
+        left: 48%;
+        top: -24px;
+        transform: translate(-50%, -50%) rotate(-90deg);
+    }
+    38% {
+        left: 8%;
+        top: -20px;
+        transform: translate(-50%, -50%) rotate(-110deg);
+    }
+    50% {
+        left: -20px;
+        top: 52%;
+        transform: translate(-50%, -50%) rotate(-180deg);
+    }
+    62% {
+        left: 8%;
+        top: calc(100% + 22px);
+        transform: translate(-50%, -50%) rotate(-248deg);
+    }
+    75% {
+        left: 52%;
+        top: calc(100% + 24px);
+        transform: translate(-50%, -50%) rotate(-270deg);
+    }
+    88% {
+        left: 90%;
+        top: calc(100% + 20px);
+        transform: translate(-50%, -50%) rotate(-294deg);
+    }
+    100% {
+        left: calc(100% + 20px);
+        top: 48%;
+        transform: translate(-50%, -50%) rotate(-378deg);
+    }
+}
+
+@keyframes bf-orbit-tight {
+    0% {
+        left: -8px;
+        top: 46%;
+        transform: translate(-50%, -50%) rotate(25deg);
+    }
+    25% {
+        left: 52%;
+        top: -11px;
+        transform: translate(-50%, -50%) rotate(90deg);
+    }
+    50% {
+        left: calc(100% + 8px);
+        top: 54%;
+        transform: translate(-50%, -50%) rotate(180deg);
+    }
+    75% {
+        left: 48%;
+        top: calc(100% + 11px);
+        transform: translate(-50%, -50%) rotate(270deg);
+    }
+    100% {
+        left: -8px;
+        top: 46%;
+        transform: translate(-50%, -50%) rotate(385deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bf-1 {
+        animation: none;
+        left: calc(100% + 6px);
+        top: -6px;
+        transform: translate(-50%, -50%) rotate(28deg);
+    }
+
+    .bf-2 {
+        animation: none;
+        left: -6px;
+        top: 6px;
+        transform: translate(-50%, -50%) rotate(-24deg);
+    }
+
+    .bf-3 {
+        animation: none;
+        left: 82%;
+        top: calc(100% + 4px);
+        transform: translate(-50%, -50%) rotate(-12deg);
+    }
+
+    .bf-wing-left,
+    .bf-wing-right {
+        animation: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero-story-row {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-story-wrap {
+        max-width: calc(100% - 36px);
+    }
+}
