@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | M. Biruntha - Frontend Developer &amp; Flutter Developer</title>
+    <meta name="description"
+        content="ATS-friendly single-page resume of M. Biruntha, Frontend Developer and Flutter Developer specializing in mobile and web application development.">
+    <meta name="author" content="M. Biruntha">
+    <link rel="canonical" href="https://biruntha-web.web.app/resume.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://biruntha-web.web.app/resume.html">
+    <meta property="og:title" content="Resume | M. Biruntha - Frontend Developer &amp; Flutter Developer">
+    <meta property="og:description"
+        content="View, print, or download the ATS-friendly single-page resume of M. Biruntha.">
+    <meta property="og:image" content="https://biruntha-web.web.app/assets/og-image.png">
+
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="resume.css?v=3">
+</head>
+
+<body class="resume-page-body">
+
+    <!-- Header (Excluded from Print/PDF) -->
+    <header class="main-header no-print" id="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                    stroke="var(--cyan)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                    style="margin-right: 10px;">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                </svg>
+                Biruntha<span class="logo-dot">.</span>
+            </a>
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="experience.html" class="nav-link">Experience</a>
+                <a href="resume.html" class="nav-link active">Resume</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-right">
+                <a href="mailto:birunthamageshwaran@gmail.com" class="btn-hire">Contact Me</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="header-line"></div>
+    </header>
+
+    <!-- Resume Preview Workspace -->
+    <main class="resume-workspace">
+
+        <!-- Action Toolbar (Outside Printable Area) -->
+        <div class="resume-toolbar no-print">
+            <div class="resume-toolbar-meta">
+                <span class="resume-toolbar-title">M. Biruntha — Resume</span>
+                <span class="resume-toolbar-sub">Single-page A4 format &middot; ATS-friendly PDF with selectable text</span>
+            </div>
+            <div class="resume-toolbar-actions">
+                <a href="assets/resume/M_Biruntha_Resume.pdf" download="M_Biruntha_Resume.pdf"
+                    class="resume-btn resume-btn-download" id="download-resume-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                    Download Resume
+                </a>
+                <button type="button" class="resume-btn resume-btn-print" id="print-resume-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 6 2 18 2 18 9" />
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                        <rect x="6" y="14" width="12" height="8" />
+                    </svg>
+                    Print Resume
+                </button>
+            </div>
+        </div>
+
+        <!-- Printable A4 Resume Sheet -->
+        <div class="resume-preview-frame">
+            <article class="resume-sheet" id="resume-sheet" aria-label="Resume of M. Biruntha">
+
+                <!-- Header -->
+                <header class="cv-header">
+                    <h1 class="cv-name">M. BIRUNTHA</h1>
+                    <p class="cv-role">Frontend Developer | Flutter Developer</p>
+                    <div class="cv-contact">
+                        <span>Tamil Nadu, India</span>
+                        <span class="cv-sep" aria-hidden="true">|</span>
+                        <a href="mailto:birunthamageshwaran@gmail.com">birunthamageshwaran@gmail.com</a>
+                        <span class="cv-sep" aria-hidden="true">|</span>
+                        <a href="https://www.linkedin.com/in/biruntha-mageshwaran-226a95306/" target="_blank"
+                            rel="noopener noreferrer">linkedin.com/in/biruntha-mageshwaran-226a95306</a>
+                        <span class="cv-sep" aria-hidden="true">|</span>
+                        <a href="https://biruntha-web.web.app/" target="_blank"
+                            rel="noopener noreferrer">biruntha-web.web.app</a>
+                    </div>
+                </header>
+
+                <!-- Professional Summary -->
+                <section class="cv-section" aria-labelledby="cv-summary-heading">
+                    <h2 class="cv-section-title" id="cv-summary-heading">Professional Summary</h2>
+                    <p class="cv-summary">
+                        Motivated Computer Science undergraduate and Frontend Developer with hands-on experience in
+                        mobile application and web development. Skilled in Flutter, Dart, React and database management,
+                        with practical experience contributing to real-world projects. Passionate about continuous
+                        learning, problem-solving and developing innovative software solutions.
+                    </p>
+                </section>
+
+                <!-- Technical Skills -->
+                <section class="cv-section" aria-labelledby="cv-skills-heading">
+                    <h2 class="cv-section-title" id="cv-skills-heading">Technical Skills</h2>
+                    <ul class="cv-skills-list">
+                        <li><span class="cv-skill-label">Programming Languages:</span> C, C++, Dart</li>
+                        <li><span class="cv-skill-label">Frontend Technologies:</span> HTML, CSS, React</li>
+                        <li><span class="cv-skill-label">Mobile Development:</span> Flutter, React Native</li>
+                        <li><span class="cv-skill-label">Database:</span> MySQL</li>
+                        <li><span class="cv-skill-label">Tools &amp; Technologies:</span> Firebase, Visual Studio Code</li>
+                    </ul>
+                </section>
+
+                <!-- Professional Experience -->
+                <section class="cv-section" aria-labelledby="cv-experience-heading">
+                    <h2 class="cv-section-title" id="cv-experience-heading">Professional Experience</h2>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">Frontend Developer</span> &mdash;
+                                <span class="cv-entry-org">ARJAVA Services</span>
+                            </div>
+                            <span class="cv-entry-meta">2026 &ndash; Present | Karaikudi</span>
+                        </div>
+                        <ul class="cv-bullets">
+                            <li>Contributing to the development and maintenance of live websites and mobile applications.</li>
+                            <li>Building responsive, user-friendly frontend interfaces aligned with UI/UX designs and performance standards.</li>
+                            <li>Collaborating on real-world software development projects following professional coding practices.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">Flutter Mobile App Developer Intern</span> &mdash;
+                                <span class="cv-entry-org">Arjava Technologies</span>
+                            </div>
+                            <span class="cv-entry-meta">2025 | Chennai, Tamil Nadu</span>
+                        </div>
+                        <ul class="cv-bullets">
+                            <li>Gained practical experience in Flutter mobile application development within a professional environment.</li>
+                            <li>Contributed to mobile application projects, feature implementation, and real-time development workflows.</li>
+                            <li>Learned structured application architectures and corporate-level coding standards.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">Learning and Development</span> &mdash;
+                                <span class="cv-entry-org">HOPE3 Foundation</span>
+                            </div>
+                            <span class="cv-entry-meta">2024</span>
+                        </div>
+                        <ul class="cv-bullets">
+                            <li>Started Flutter mobile application development journey in 2024 through structured training.</li>
+                            <li>Developed practical programming, user interface building, and software development skills.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section class="cv-section" aria-labelledby="cv-projects-heading">
+                    <h2 class="cv-section-title" id="cv-projects-heading">Projects</h2>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">DFW Temple Walk</span>
+                            </div>
+                            <span class="cv-entry-meta">Mobile App &middot; Community &amp; Event Companion</span>
+                        </div>
+                        <p class="cv-project-desc">
+                            Mobile application supporting the Dallas-Fort Worth Panguni Uththiram temple walk event with
+                            route maps, notifications, spiritual media, and emergency SOS functionality to keep devotees
+                            connected, informed, and safe throughout their journey.
+                        </p>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">One Word Wonder</span>
+                            </div>
+                            <span class="cv-entry-meta">Mobile App &middot; Bilingual (English &amp; Tamil)</span>
+                        </div>
+                        <p class="cv-project-desc">
+                            English vocabulary learning application designed to improve users&rsquo; vocabulary through
+                            consistent daily learning, presenting a new word each day with meanings, example sentences,
+                            and Tamil translations for accessible bilingual learning.
+                        </p>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">CampusCycle</span>
+                            </div>
+                            <span class="cv-entry-meta">Mobile App &middot; Campus Community &amp; Sustainability</span>
+                        </div>
+                        <p class="cv-project-desc">
+                            College-focused mobile application helping students buy, sell, exchange, and donate academic
+                            and everyday items within their campus community, promoting reuse, resource affordability,
+                            and reduced waste on campus.
+                        </p>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">Crew Call</span>
+                            </div>
+                            <span class="cv-entry-meta">Flutter &middot; Event Management &amp; Networking</span>
+                        </div>
+                        <p class="cv-project-desc">
+                            Dual-role mobile application with Organizer and Talent accounts enabling event organizers to
+                            discover and invite skilled individuals for paid and volunteer event opportunities based on
+                            registered skills.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section class="cv-section" aria-labelledby="cv-education-heading">
+                    <h2 class="cv-section-title" id="cv-education-heading">Education</h2>
+                    <div class="cv-entry">
+                        <div class="cv-entry-head">
+                            <div class="cv-entry-title-group">
+                                <span class="cv-entry-title">Bachelor of Science in Computer Science</span>
+                            </div>
+                            <span class="cv-entry-meta">2024 &ndash; 2027 | Currently Pursuing</span>
+                        </div>
+                        <p class="cv-entry-sub">Nachiappa Swamigal Arts and Science College</p>
+                    </div>
+                </section>
+
+                <!-- Achievements -->
+                <section class="cv-section" aria-labelledby="cv-achievements-heading">
+                    <h2 class="cv-section-title" id="cv-achievements-heading">Achievements and Activities</h2>
+                    <ul class="cv-bullets">
+                        <li>Handball player with district, zonal, and state-level participation.</li>
+                        <li>Built multiple mobile and web applications across client, personal, and learning projects (including Secret Box).</li>
+                    </ul>
+                </section>
+
+                <!-- Languages -->
+                <section class="cv-section" aria-labelledby="cv-languages-heading">
+                    <h2 class="cv-section-title" id="cv-languages-heading">Languages</h2>
+                    <p class="cv-plain-text">Tamil, English</p>
+                </section>
+
+            </article>
+        </div>
+
+        <p class="resume-note no-print">
+            Tip: Use <strong>Download Resume</strong> for the exact ATS-friendly A4 PDF (<code>M_Biruntha_Resume.pdf</code>),
+            or <strong>Print Resume</strong> to print directly from your browser.
+        </p>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('main-header');
+            const onScroll = () => {
+                if (header) header.classList.toggle('scrolled', window.scrollY > 20);
+            };
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+
+            const menuToggle = document.getElementById('menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', () => {
+                    menuToggle.classList.toggle('open');
+                    navLinks.classList.toggle('open');
+                });
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        menuToggle.classList.remove('open');
+                        navLinks.classList.remove('open');
+                    });
+                });
+            }
+
+            const printBtn = document.getElementById('print-resume-btn');
+            if (printBtn) {
+                printBtn.addEventListener('click', () => window.print());
+            }
+        });
+    </script>
+</body>
+
+</html>
